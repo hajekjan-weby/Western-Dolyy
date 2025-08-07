@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Westernové městečko Hill Valley</title>
+    <link rel="stylesheet" href="../css/contact.css">
+    </head>
+<body>
+    <header>
+        <nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-list">
+                <li><a href="index.html">Domů</a></li>
+                <li><a href="accomodation.html">Ubytování</a></li>
+                <li><a href="events.html">Akce</a></li>
+                <li><a href="gallery.html">Galerie</a></li>
+                <li><a href="trips.html">Výlety</a></li>
+                <li><a href="association.html">Spolek</a></li>
+                <li><a href="livingcars.html">Karavany</a></li>
+                <li><a href="projizdky.html">Projížďky</a></li>
+                <li><a href="contact.html" class="active">Kontakt</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero">
+            <h2>Máte otázky? Kontaktujte nás</h2>
+            <h1>Kontaktní informace</h1>
+        </section>
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Jak nás kontaktovat</h2>
+                    <div class="divider"></div>
+                    <p>Jsme vám k dispozici pro jakékoli dotazy nebo rezervace</p>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="content-box">
+                        <div class="sheriff-card">
+                            <div class="sheriff-image">
+                                <i class="fas fa-user-circle" style="font-size: 8rem; color: #8b4513;"></i>
+                            </div>
+                            <h3>Šerif Vítězslav Čeliš</h3>
+                            <p>Hlavní kontaktní osoba</p>
+                        </div>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div class="details">
+                                    <h4>Telefon</h4>
+                                    <p>728 822 337</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div class="details">
+                                    <h4>Email</h4>
+                                    <p>westerndoly@seznam.cz</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div class="details">
+                                    <h4>Adresa</h4>
+                                    <p>Westernové městečko Hill Valley, Doly, okr. Chrudim</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bank-details">
+                            <h4>Bankovní spojení</h4>
+                            <p>293738761 /0300</p>
+                            <p>ČSOB</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <div class="content-box">
+                        <h3>Poslat zprávu</h3>
+                        <p>Můžete nám napsat přímo z tohoto formuláře a my se vám co nejdříve ozveme.</p>
+                        
+                        <form>
+                            <div class="form-group">
+                                <label for="name">Jméno a příjmení <span class="required">*</span></label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Telefon</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Předmět <span class="required">*</span></label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Vyberte předmět zprávy</option>
+                                    <option value="reservation">Rezervace ubytování</option>
+                                    <option value="caravan">Stání pro karavan</option>
+                                    <option value="event">Akce a události</option>
+                                    <option value="partnership">Spolupráce</option>
+                                    <option value="other">Jiný dotaz</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Zpráva <span class="required">*</span></label>
+                                <textarea id="message" name="message" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">Odeslat zprávu</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Westernové městečko Hill Valley. Všechna práva vyhrazena.</p>
+            <span class="footer-divider">|</span>
+            <p>
+                <a href="#">Podmínky použití</a> 
+                <span class="footer-divider">|</span>
+                <a href="#">Ochrana osobních údajů</a>
+            </p>
+        </div>
+    </footer>
+    
+    <script>
+        // Mobilní menu toggle
+        document.querySelector('.mobile-menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-list').classList.toggle('active');
+        });
+        
+        // Formulář - ukázka odeslání
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Děkujeme za vaši zprávu! Šerif se vám brzy ozve zpět.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

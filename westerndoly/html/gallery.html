@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Western Doly - Galerie</title>
+    <link rel="stylesheet" href="../css/gallery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-list">
+                <li><a href="index.html">Domů</a></li>
+                <li><a href="accomodation.html">Ubytování</a></li>
+                <li><a href="events.html">Akce</a></li>
+                <li><a href="gallery.html" class="active">Galerie</a></li>
+                <li><a href="trips.html">Výlety</a></li>
+                <li><a href="association.html">Spolek</a></li>
+                <li><a href="livingcars.html">Karavany</a></li>
+                <li><a href="projizdky.html">Projížďky</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero">
+            <h2>Prohlédněte si naše zážitky</h2>
+            <h1>„ Galerie Hill Valley “</h1>
+        </section>
+    </header>
+
+    <main>
+        <section class="gallery-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Fotogalerie</h2>
+                    <div class="divider"></div>
+                    <p>Prohlédněte si atmosféru našeho westernového městečka</p>
+                </div>
+
+                <!-- Filtry -->
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">Vše</button>
+                    <button class="filter-btn" data-filter="accommodation">Ubytování</button>
+                    <button class="filter-btn" data-filter="events">Akce</button>
+                    <button class="filter-btn" data-filter="association">Spolek</button>
+                </div>
+
+                <!-- Galerie fotek -->
+                <div class="photo-gallery">
+                    <!-- Foto 1 -->
+                    <div class="photo-item" data-category="accommodation">
+                        <img src="../img/gallery/accommodation1.jpg" alt="Ubytování 1">
+                        <div class="photo-overlay">
+                            <h3>Kovbojské chatky</h3>
+                            <p>Pohodlné ubytování v srdci městečka</p>
+                        </div>
+                    </div>
+                    <!-- Foto 2 -->
+                    <div class="photo-item" data-category="accommodation">
+                        <img src="../img/gallery/accommodation2.jpg" alt="Ubytování 2">
+                        <div class="photo-overlay">
+                            <h3>Karavany</h3>
+                            <p>Autentické ubytování v karavanech</p>
+                        </div>
+                    </div>
+                    <!-- Foto 3 -->
+                    <div class="photo-item" data-category="events">
+                        <img src="../img/gallery/event1.jpg" alt="Akce 1">
+                        <div class="photo-overlay">
+                            <h3>Kovbojská show</h3>
+                            <p>Adrenalinové představení našich kaskadérů</p>
+                        </div>
+                    </div>
+                    <!-- Foto 4 -->
+                    <div class="photo-item" data-category="events">
+                        <img src="../img/gallery/event2.jpg" alt="Akce 2">
+                        <div class="photo-overlay">
+                            <h3>Divoký večer</h3>
+                            <p>Zábava a tanec pod hvězdami</p>
+                        </div>
+                    </div>
+                    <!-- Foto 5 -->
+                    <div class="photo-item" data-category="association">
+                        <img src="../img/gallery/association1.jpg" alt="Spolek 1">
+                        <div class="photo-overlay">
+                            <h3>Setkání členů</h3>
+                            <p>Pravidelná setkání našeho spolku</p>
+                        </div>
+                    </div>
+                    <!-- Foto 6 -->
+                    <div class="photo-item" data-category="association">
+                        <img src="../img/gallery/association2.jpg" alt="Spolek 2">
+                        <div class="photo-overlay">
+                            <h3>Dobrovolníci</h3>
+                            <p>Práce na údržbě městečka</p>
+                        </div>
+                    </div>
+                    <!-- Foto 7 -->
+                    <div class="photo-item" data-category="events">
+                        <img src="../img/gallery/event3.jpg" alt="Akce 3">
+                        <div class="photo-overlay">
+                            <h3>Dětský den</h3>
+                            <p>Zábava pro nejmenší návštěvníky</p>
+                        </div>
+                    </div>
+                    <!-- Foto 8 -->
+                    <div class="photo-item" data-category="accommodation">
+                        <img src="../img/gallery/accommodation3.jpg" alt="Ubytování 3">
+                        <div class="photo-overlay">
+                            <h3>Pokoje v saloonu</h3>
+                            <p>Stylové ubytování přímo v saloonu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="video-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Videogalerie</h2>
+                    <div class="divider"></div>
+                    <p>Pusťte si videa z našeho westernového městečka</p>
+                </div>
+
+                <div class="video-gallery">
+                    <!-- Video 1 -->
+                    <div class="video-item">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+                        </div>
+                        <h3>Prohlídka městečka</h3>
+                        <p>Kompletní prohlídka areálu Hill Valley</p>
+                    </div>
+                    <!-- Video 2 -->
+                    <div class="video-item">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+                        </div>
+                        <h3>Kovbojská show</h3>
+                        <p>Ukázka naší kovbojské show</p>
+                    </div>
+                    <!-- Video 3 -->
+                    <div class="video-item">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+                        </div>
+                        <h3>Výroba karavanu</h3>
+                        <p>Jak vznikají naše autentické karavany</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Westernové městečko Hill Valley. Všechna práva vyhrazena.</p>
+            <span class="footer-divider"></span>
+            <p>
+                <a href="#">Podmínky použití</a> 
+                <span class="footer-divider">|</span>
+                <a href="#">Ochrana osobních údajů</a>
+            </p>
+        </div>
+    </footer>
+    
+    <script>
+        // Mobilní menu toggle
+        document.querySelector('.mobile-menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-list').classList.toggle('active');
+        });
+
+        // Filtry galerie
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const photoItems = document.querySelectorAll('.photo-item');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Odstranit aktivní třídu ze všech tlačítek
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Přidat aktivní třídu na kliknuté tlačítko
+                button.classList.add('active');
+                
+                const filter = button.getAttribute('data-filter');
+                
+                photoItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
